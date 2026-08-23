@@ -1,0 +1,27 @@
+[
+  {
+    "user_id": 8834907202,
+    "customer_name": "Валижонов кодиржон",
+    "customer_phone": "+998941866740",
+    "customer_address": "гуфур гулять метро",
+    "payment_method": "Етказилганда нақд пул",
+    "items": [
+      {
+        "key": "201_48 (M)_Қора",
+        "product_id": 201,
+        "name": "Итальянча Slim-Fit Костюм-Шим (Italian Slim Suit)",
+        "price": 920000,
+        "size": "48 (M)",
+        "color": "Қора",
+        "quantity": 1,
+        "total": 920000
+      }
+    ],
+    "subtotal": 920000,
+    "delivery": 0,
+    "total": 920000,
+    "order_id": "ORD-20260824033602-202",
+    "created_at": "2026-08-24T03:36:02.536151",
+    "status": "Янги"
+  }
+]
